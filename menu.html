@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#321f2d" />
+  <title>Menu — Recipe Secrets</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="menu-page">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span>RECIPE</span><strong>secrets</strong></a>
+    <nav class="desktop-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a class="active" href="menu.html">Menu</a><a href="index.html#story">Our story</a><a href="index.html#visit">Visit</a></nav>
+    <a class="header-book" href="index.html#book">Book a table</a>
+    <button class="menu-toggle" aria-label="Open navigation"><span></span><span></span></button>
+  </header>
+  <main>
+    <section class="menu-intro shell"><div class="section-kicker">The good stuff</div><h1>Our <em>menu.</em></h1><p>Small plates for sharing, big flavours for remembering. Our menu changes with the market — this is a taste of what's on tonight.</p><div class="menu-meta"><span>Tue–Sat · 5:30pm–11:30pm</span><span>All prices in SGD</span></div></section>
+    <section class="menu-list shell">
+      <div class="filter-row" aria-label="Menu filters"><button class="filter active">All dishes</button><button class="filter">Small plates</button><button class="filter">Mains</button><button class="filter">Sweet things</button><button class="filter diet">♧ Vegetarian</button></div>
+      <div class="menu-category"><div class="category-heading"><h2>Small plates</h2><span>To share, or not</span></div>
+        <article class="menu-item"><div><div class="item-title"><h3>Coal-roasted carrots</h3><span class="dietary">V · GF</span></div><p>Labneh, burnt honey, pistachio &amp; mint</p></div><strong>$14</strong></article>
+        <article class="menu-item"><div><div class="item-title"><h3>Hokkaido scallop crudo</h3><span class="dietary">GF</span></div><p>Green mango, finger lime, coconut &amp; chilli</p></div><strong>$21</strong></article>
+        <article class="menu-item"><div><div class="item-title"><h3>Chicken liver parfait</h3><span class="dietary">—</span></div><p>Grape mostarda, grilled sourdough &amp; sea salt</p></div><strong>$16</strong></article>
+      </div>
+      <div class="menu-category"><div class="category-heading"><h2>From the fire</h2><span>With a little smoke</span></div>
+        <article class="menu-item"><div><div class="item-title"><h3>Charred beef rib</h3><span class="dietary">GF</span></div><p>Black garlic, pickled shallot, green pepper jus</p></div><strong>$32</strong></article>
+        <article class="menu-item"><div><div class="item-title"><h3>Market garden</h3><span class="dietary">V · VG</span></div><p>Herbs, whipped tofu, sesame crunch &amp; citrus</p></div><strong>$19</strong></article>
+        <article class="menu-item"><div><div class="item-title"><h3>Roasted market fish</h3><span class="dietary">GF</span></div><p>Tomato broth, sourdough crumb &amp; fresh herbs</p></div><strong>$28</strong></article>
+      </div>
+      <div class="menu-category dessert-category"><div class="category-heading"><h2>Sweet things</h2><span>End on a high</span></div>
+        <article class="menu-item"><div><div class="item-title"><h3>Strawberry cloud</h3><span class="dietary">V</span></div><p>Mascarpone, basil sugar &amp; oat crumble</p></div><strong>$14</strong></article>
+        <article class="menu-item"><div><div class="item-title"><h3>Dark chocolate tart</h3><span class="dietary">V</span></div><p>Olive oil, cacao nib &amp; smoked salt</p></div><strong>$13</strong></article>
+      </div>
+      <div class="allergy-note"><span>✦</span><p>Please inform our team of any allergies or dietary requirements. We’re happy to help.</p></div>
+    </section>
+  </main>
+  <footer class="site-footer shell"><div class="brand brand-footer"><span>RECIPE</span><strong>secrets</strong></div><p>Seasonal food, generous pours.<br />Tiong Bahru, Singapore.</p><div class="footer-links"><a href="mailto:hello@recipesecrets.example">Email</a><a href="index.html">Home</a><a href="#instagram">Instagram</a></div></footer>
+  <script>document.querySelectorAll('.filter').forEach(btn => btn.addEventListener('click', () => { document.querySelectorAll('.filter').forEach(b => b.classList.remove('active')); btn.classList.add('active'); }));</script>
+</body>
+</html>
